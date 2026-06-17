@@ -26,8 +26,8 @@ response = client.chat.completions.create(
     ],
     stream=False,
     # 如果你想要启用思考模式，可以把下面两行的注释去掉
-    # reasoning_effort="high",
-    # extra_body={"thinking": {"type": "enabled"}}
+    reasoning_effort="high",
+    extra_body={"thinking": {"type": "enabled"}}
 )
 
 # 5. 打印回复
